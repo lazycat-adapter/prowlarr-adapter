@@ -6,7 +6,7 @@ source:
     revision: 51c6aab6474b4c24578b015a620e46743ea5d78b
     tag: v3.2.1.5871
 fingerprint: sha256:5a02018f591196787579cd19477c62e6694331a05ea600d0631d67c09424f7ce
-status: packaged
+status: submitted
 images:
     - id: server
       source_ref: lscr.io/linuxserver/prowlarr:3.2.1@sha256:77efc7ec80d94d6b576d1ed59f5c03cfb61ff805dbbc20d89e55838c859d86cb
@@ -51,3 +51,18 @@ application:
 
         This list of changes was [auto generated](https://dev.azure.com/Prowlarr/a958e221-aeac-4b0e-a862-d8ffe1df4b09/_release?releaseId=275&_a=release-summary).</details>
 packaged_at: 2026-12-25T19:24:34.431090856Z
+reviews:
+    - id: 26296
+      source:
+        kind: git
+        version: 3.2.1
+        ref: refs/tags/v3.2.1.5871
+        revision: 51c6aab6474b4c24578b015a620e46743ea5d78b
+        tag: v3.2.1.5871
+      fingerprint: sha256:5a02018f591196787579cd19477c62e6694331a05ea600d0631d67c09424f7ce
+      application_version: 3.2.1
+      lpk_sha256: ea42747ca088ff7d3b2fd9173da6373d2c14a56041b32d2e23a143359f7de89f
+      status: waiting
+      created_at: 2026-12-25T19:24:55.87Z
+      submitted_at: 2026-12-25T19:24:56.030305189Z
+      checked_at: 2026-12-25T19:24:56.030306023Z
