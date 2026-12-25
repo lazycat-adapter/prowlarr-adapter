@@ -3,10 +3,10 @@ application:
   multi_instance: false
   routes:
     - /=http://server.cloud.lazycat.app.prowlarr.lzcapp:9696
-
 services:
   server:
-    image: registry.lazycat.cloud/aixinyin/linuxserver/prowlarr:cbfcdf0a4a4aa8db
+    # upstream: lscr.io/linuxserver/prowlarr:3.2.1@sha256:77efc7ec80d94d6b576d1ed59f5c03cfb61ff805dbbc20d89e55838c859d86cb
+    image: registry.lazycat.cloud/peter/linuxserver/prowlarr:3443e8d06140c4ab
     binds:
       # 旧包路径保持不变：配置/数据库与旧 home 挂载
       - /lzcapp/var/conf:/config
@@ -21,7 +21,6 @@ services:
       timeout: 5s
       retries: 3
       start_period: 30s
-
 # 旧包绑定 /lzcapp/run/mnt/home，保留对旧 home 的兼容访问
 ext_config:
   enable_document_access: true
