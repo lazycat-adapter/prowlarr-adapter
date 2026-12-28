@@ -6,7 +6,7 @@ source:
     revision: 51c6aab6474b4c24578b015a620e46743ea5d78b
     tag: v3.2.1.5871
 fingerprint: sha256:5a02018f591196787579cd19477c62e6694331a05ea600d0631d67c09424f7ce
-status: packaged
+status: submitted
 images:
     - id: server
       source_ref: lscr.io/linuxserver/prowlarr:3.2.1@sha256:77efc7ec80d94d6b576d1ed59f5c03cfb61ff805dbbc20d89e55838c859d86cb
@@ -67,3 +67,17 @@ reviews:
       created_at: 2026-12-25T19:24:55.87Z
       submitted_at: 2026-12-25T19:24:56.030305189Z
       checked_at: 2026-12-28T08:21:01.774109434Z
+    - id: 26552
+      source:
+        kind: git
+        version: 3.2.1
+        ref: refs/tags/v3.2.1.5871
+        revision: 51c6aab6474b4c24578b015a620e46743ea5d78b
+        tag: v3.2.1.5871
+      fingerprint: sha256:5a02018f591196787579cd19477c62e6694331a05ea600d0631d67c09424f7ce
+      application_version: 3.2.2
+      lpk_sha256: eb9a0428b7f3d0d214f67e45726bb86053bdadeb08816e3305264eba6fc99d75
+      status: waiting
+      created_at: 2026-12-28T08:48:16.734Z
+      submitted_at: 2026-12-28T08:48:16.900836434Z
+      checked_at: 2026-12-28T08:48:16.900836825Z
