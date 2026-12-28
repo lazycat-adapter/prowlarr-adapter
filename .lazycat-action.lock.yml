@@ -62,7 +62,8 @@ reviews:
       fingerprint: sha256:5a02018f591196787579cd19477c62e6694331a05ea600d0631d67c09424f7ce
       application_version: 3.2.1
       lpk_sha256: ea42747ca088ff7d3b2fd9173da6373d2c14a56041b32d2e23a143359f7de89f
-      status: waiting
+      status: rejected
+      reason: 从商店版本升级上来出现400错误
       created_at: 2026-12-25T19:24:55.87Z
       submitted_at: 2026-12-25T19:24:56.030305189Z
-      checked_at: 2026-12-25T19:24:56.030306023Z
+      checked_at: 2026-12-28T08:21:01.774109434Z
