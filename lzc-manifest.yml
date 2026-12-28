@@ -1,8 +1,11 @@
 application:
   subdomain: prowlarr
   multi_instance: false
-  routes:
-    - /=http://server.cloud.lazycat.app.prowlarr.lzcapp:9696
+  upstreams:
+    - location: /
+      backend: http://server:9696
+      disable_trim_location: true
+      use_backend_host: false
 services:
   server:
     # upstream: lscr.io/linuxserver/prowlarr:3.2.1@sha256:77efc7ec80d94d6b576d1ed59f5c03cfb61ff805dbbc20d89e55838c859d86cb
@@ -15,6 +18,7 @@ services:
       - PUID=1000
       - PGID=1000
       - TZ=Etc/UTC
+      - "PROWLARR__SERVER__ALLOWEDHOSTS={{ .S.AppDomain }},*.{{ .S.BoxDomain }},server,*.lzcapp"
     healthcheck:
       test: ["CMD", "curl", "-fsS", "http://127.0.0.1:9696/ping"]
       interval: 30s
